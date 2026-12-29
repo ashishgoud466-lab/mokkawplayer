@@ -1,0 +1,13 @@
+{
+  "appId": "com.mokkaw.mp3player",
+  "appName": "Mokkaw MP3",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#000000",
+    "allowMixedContent": true
+  }
+}
